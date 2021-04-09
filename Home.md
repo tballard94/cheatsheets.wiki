@@ -1,0 +1,1 @@
+Repository focused on statistical analysis and exploration used on various data sets for academic, personal and professional projects.
